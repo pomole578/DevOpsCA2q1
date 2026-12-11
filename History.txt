@@ -535,3 +535,10 @@ EOF
   416  git push origin main
   417  whoami > Me.txt
   418  history > History.txt
+  419  ls
+  420  git add Me.txt History.txt
+  421  git commit -m "Add Me and History files"
+  422  git push origin main
+  423  git status
+  424  whoami > Me.txt
+  425  history > History.txt
